@@ -11,15 +11,7 @@
 
 ---
 
-## 📱 Screenshots
 
-<p align="center">
-  <img src="URL_TO_IMAGE_1" width="200" alt="Home Screen">
-  <img src="URL_TO_IMAGE_2" width="200" alt="Detail Screen">
-  <img src="URL_TO_IMAGE_3" width="200" alt="Search Screen">
-</p>
-
----
 
 ## ✨ Features
 
@@ -38,26 +30,7 @@
 * **UI Framework:** SwiftUI
 * **Networking:** URLSession (or Alamofire)
 * **Architecture:** MVVM (Model-View-ViewModel)
-* **API:** [The Movie Database (TMDB) API](https://www.themoviedb.org/) *(Eğer API kullandıysan burayı bırak, kullanmadıysan sil)*
+* **API:** [The Movie Database (TMDB) API](https://www.themoviedb.org/)
 
----
 
-## 🚀 Installation & Setup
 
-1.  Clone the repository:
-    ```bash
-    git clone [https://github.com/ZeynepAsln/LooktoWatch.git](https://github.com/ZeynepAsln/LooktoWatch.git)
-    ```
-2.  Open the project in **Xcode**.
-3.  (Optional) Add your API Key in `Constants.swift` or `Config` file.
-4.  Select a simulator or a connected device.
-5.  Press **Cmd + R** to run.
-
----
-
-## 📬 Contact
-
-**Zeynep ASLAN**
-
-- LinkedIn: [Zeynep Aslan](https://www.linkedin.com/in/zeynep-aslan-0890172ab/)
-- Email: zeynep.aslann28@gmail.com
